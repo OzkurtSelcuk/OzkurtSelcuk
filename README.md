@@ -1,37 +1,27 @@
-# Merhaba, ben Selçuk 👋
+# Selçuk Özkurt
 
-**TR** · [English below](#hi-im-selçuk-)
+**Junior Backend Developer** · Denizli, Turkey
 
-Denizli'de yaşayan bir **junior backend geliştiriciyim**. C# / .NET, Python ve JavaScript / TypeScript ile çalışıyorum. Staj deneyimlerim veri mühendisliği ve .NET backend alanlarında.
-
-🌐 Portfolyo: [selcukozkurt.vercel.app](https://selcukozkurt.vercel.app)
-
-## Öne çıkan projeler
-
-- **[BlindTrade](https://github.com/OzkurtSelcuk/blindtrade)** ([canlı](https://ozkurtselcuk.github.io/blindtrade/)): İndikatör bilmeyenler için sade dilde kripto teknik analiz aracı. RSI, MACD, EMA ve Bollinger değerlerini hesaplar, sonucu anlaşılır cümlelerle anlatır.
-- **[Nereyiz?](https://github.com/OzkurtSelcuk/nereyiz)** ([canlı](https://ozkurtselcuk.github.io/nereyiz/)): Süreli coğrafya quizleri. Ülkeleri, başkentleri ve bayrakları yaz, haritayı doldur.
-- **[BlogPanel](https://github.com/OzkurtSelcuk/BlogPanel)**: NestJS, TypeORM ve PostgreSQL ile yazılmış blog API'si (yazılar, kategoriler, etiketler, kullanıcılar) ve React arayüzü.
-- **[MailSender](https://github.com/OzkurtSelcuk/MailSender)**: C# Windows Forms ile SMTP üzerinden e-posta gönderme uygulaması.
-
-## Kullandığım teknolojiler
-
-C# · .NET · Python · JavaScript · TypeScript · NestJS · React · PostgreSQL · SQLite
+[Portfolio](https://selcukozkurt.vercel.app) · [Türkçe](README.tr.md)
 
 ---
 
-# Hi, I'm Selçuk 👋
-
-I'm a **junior backend developer** based in Denizli, Turkey. I work with C# / .NET, Python and JavaScript / TypeScript. My internships were in data engineering and .NET backend development.
-
-🌐 Portfolio: [selcukozkurt.vercel.app](https://selcukozkurt.vercel.app)
+I build small, complete projects end to end: an API, a database and a user interface. I work mainly with C# / .NET, Python and TypeScript, and my internships were in data engineering and .NET backend development.
 
 ## Featured projects
 
-- **[BlindTrade](https://github.com/OzkurtSelcuk/blindtrade)** ([live](https://ozkurtselcuk.github.io/blindtrade/)): A plain-language crypto technical analysis tool for people who don't know indicators. It calculates RSI, MACD, EMA and Bollinger values and explains the result in simple sentences.
-- **[Nereyiz?](https://github.com/OzkurtSelcuk/nereyiz)** ([live](https://ozkurtselcuk.github.io/nereyiz/)): Timed geography quizzes. Type countries, capitals and flags and fill in the map.
-- **[BlogPanel](https://github.com/OzkurtSelcuk/BlogPanel)**: A blog API (posts, categories, tags, users) built with NestJS, TypeORM and PostgreSQL, with a React frontend.
-- **[MailSender](https://github.com/OzkurtSelcuk/MailSender)**: A C# Windows Forms app that sends email over SMTP.
+| Project | Description | Stack |
+|---|---|---|
+| [BlindTrade](https://github.com/OzkurtSelcuk/blindtrade) ([live](https://ozkurtselcuk.github.io/blindtrade/)) | Plain-language crypto technical analysis. Calculates RSI, MACD, EMA and Bollinger values and explains them in simple sentences. | JavaScript |
+| [Nereyiz?](https://github.com/OzkurtSelcuk/nereyiz) ([live](https://ozkurtselcuk.github.io/nereyiz/)) | Timed geography quizzes: type countries, capitals and flags and fill in the map. | JavaScript |
+| [BlogPanel](https://github.com/OzkurtSelcuk/BlogPanel) | Blog API with posts, categories, tags and users, plus a React frontend. | NestJS, TypeORM, PostgreSQL, React |
+| [MailSender](https://github.com/OzkurtSelcuk/MailSender) | Desktop app that sends email over SMTP. | C#, .NET, Windows Forms |
 
-## Tech
+## Skills
 
-C# · .NET · Python · JavaScript · TypeScript · NestJS · React · PostgreSQL · SQLite
+| | |
+|---|---|
+| **Languages** | C#, Python, JavaScript, TypeScript |
+| **Backend** | .NET, NestJS, Express |
+| **Frontend** | React, Vite |
+| **Data** | PostgreSQL |
